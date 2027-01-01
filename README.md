@@ -56,13 +56,17 @@ npm run dev        # http://localhost:3000
 
 ## Deploy to Vercel
 
-The site is live at https://ajay-kaushal.vercel.app. To publish changes, run this in this folder:
+The site is live at https://ajay-kaushal.vercel.app. Every push to `main` publishes it by itself, usually within two minutes:
 
 ```bash
-vercel deploy --prod --project ajay-kaushal --scope wolves18
+git add -A
+git commit -m "Describe the change"
+git push
 ```
 
-That is a direct upload from this computer. The steps below set up publishing from a Git repository instead.
+Run `npm test` and `npm run build` first. If a build fails on Vercel, the current version stays online. To undo a bad change, open the project in Vercel, go to Deployments, and choose Instant Rollback.
+
+To set it up again from scratch:
 
 1. Put this folder in a Git repository and import it at [vercel.com/new](https://vercel.com/new). If the repository holds the parent folder, set Root Directory to `site`.
 2. Add the environment variables below and deploy.
