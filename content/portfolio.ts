@@ -23,8 +23,11 @@ export const profile = {
   availability: "Open to remote and hybrid roles",
   email: "ajaykaushal465@gmail.com",
   resume: "/Ajay_Kaushal_Resume.pdf",
-  /** Add GitHub and other profiles here once confirmed. They appear in the hero, contact section and search data. */
-  links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/ajay-kaushal-014093141/" }],
+  /** Add other profiles here once confirmed. They appear in the hero, contact section, footer and search data. */
+  links: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/ajay-kaushal-014093141/" }, // keep first: the About and Projects buttons use it
+    { label: "GitHub", href: "https://github.com/ajkausha161997" },
+  ],
 };
 
 /** The contact section. Email, location, availability and links come from `profile`. */
